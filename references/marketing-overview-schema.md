@@ -14,7 +14,7 @@ The **marketing skill owns this file**. Other skills (user-experience-engineer, 
 
 ## Hard Rule — No Secrets
 
-**Never store secrets, passwords, tokens, API keys, or connection strings in this file.** Credentials appear **only as a reference to a secret-store key NAME** (`credentials_ref`), resolvable via the house secret tooling (dc / Infisical). Example: `credentials_ref: services.demo_admin_password` — never the value. This file is committed to the product repo; treat anything pasted into it as public.
+**Never store secrets, passwords, tokens, API keys, or connection strings in this file.** Credentials appear **only as a reference to a secret-store key NAME** (`credentials_ref`), resolvable via the project secret-store tooling. Example: `credentials_ref: services.demo_admin_password (key NAME only)` — never the value. This file is committed to the product repo; treat anything pasted into it as public.
 
 ## Field Reference
 

@@ -86,9 +86,9 @@ comes from, not by preference:
 
 | Strategy | Shape | Best for | Costs |
 |----------|-------|----------|-------|
-| **Subdomain** | `price.aifighter.com`, `copy.derobot.is` | Large layout deltas, isolated caches, per-experiment analytics scopes | DNS + cert per arm; canonical tags mandatory or SEO splits |
-| **Path** | `aifighter.com/landing-pages/anchor-pricing/` | Default. Copy/price variants, single-domain authority | Routing per arm; still needs canonical tags |
-| **Query param** | `gotta.cc/?lp=copy-b&src=x` | Zero-infra quick tests, social-share carry | Cache-key pollution, param leakage into internal links — strip before internal nav |
+| **Subdomain** | `price.example.com`, `copy.example.com` | Large layout deltas, isolated caches, per-experiment analytics scopes | DNS + cert per arm; canonical tags mandatory or SEO splits |
+| **Path** | `example.com/landing-pages/anchor-pricing/` | Default. Copy/price variants, single-domain authority | Routing per arm; still needs canonical tags |
+| **Query param** | `example.com/?lp=copy-b&src=x` | Zero-infra quick tests, social-share carry | Cache-key pollution, param leakage into internal links — strip before internal nav |
 
 Rules regardless of strategy:
 - Every variant URL carries a canonical tag pointing at the base page, so bandit

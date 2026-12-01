@@ -45,7 +45,7 @@ A single URL (e.g. `yoursite.com/press`) or shared folder. Journalists and newsl
 > Launching publicly Tuesday. Happy to give you early access now, or an exclusive angle if useful — 90-second demo: [link]. Press kit: [link].
 >
 > Either way, thanks for the newsletter.
-> — Keith
+> — The Author
 
 **Follow-up:** one bump after 5-7 days ("floating this up — launch went well: front page of HN / #4 on PH"). Never a second bump.
 

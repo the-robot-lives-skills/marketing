@@ -30,7 +30,7 @@ Position, package, and launch products so the right people hear about them at th
 
 ## Overview
 
-The Marketing skill turns a finished (or nearly finished) product into a launch: a positioning statement people repeat, announcements people share, and a launch sequence that compounds across channels instead of fizzling in one post. It is built for solo developers and small teams shipping portfolio products (codefre.sh, derobot.is, aifighter.com, gotta.cc, iotgo.io) and skills/tools-as-products. It provides:
+The Marketing skill turns a finished (or nearly finished) product into a launch: a positioning statement people repeat, announcements people share, and a launch sequence that compounds across channels instead of fizzling in one post. It is built for solo developers and small teams shipping portfolio products (their own sites and products) and skills/tools-as-products. It provides:
 
 - **Positioning & messaging frameworks** — jobs-to-be-done analysis, category point-of-view, message hierarchy from headline to feature bullet
 - **Launch planning** — launch-type selection (soft launch, Product Hunt, Hacker News, community-first, staged rollout) with timeline-phased checklists
@@ -148,7 +148,7 @@ plan 3–5 style directions → prepare `.media.prompt` prompts (nano banana /
 `gemini-2.5-flash-image` preferred) → **hard gate: user approves plan + prompts** →
 generate → agent critique + user feedback loop → proceed only with the
 user-selected direction. Tool detection: `generate-media-prompt` CLI first,
-npl-mcp media tool when live, inline SVG/HTML fallback with disclosed downgrade.
+MCP media tool when live, inline SVG/HTML fallback with disclosed downgrade.
 
 This skill's mockups: campaign key visuals plus OG/social variants.
 Gate trigger: any campaign or launch that needs key-visual / campaign art direction.

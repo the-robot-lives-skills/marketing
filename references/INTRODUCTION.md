@@ -24,7 +24,7 @@ inputs:
       type: freeform
       required: true
       description: "What to do: position, plan a launch, write announcements, run a campaign, plan a landing-page experiment, or retro"
-      example: "plan a Product Hunt launch for gotta.cc"
+      example: "plan a Product Hunt launch for myproduct.com"
     - name: product
       type: freeform
       required: false
@@ -142,13 +142,13 @@ conventions:
 ## Quick Examples
 
 ### Full launch
-`/marketing plan and prep a Show HN launch for codefre.sh`
+`/marketing plan and prep a Show HN launch for myproduct.com`
 
 ### Single announcement
-`/marketing write the v2.0 release announcement set for derobot.is`
+`/marketing write the v2.0 release announcement set for myproduct.com`
 
 ### Landing-page experiment
-`/marketing plan a multi-armed bandit experiment on codefresh's landing page testing three price schemes and two headline variants`
+`/marketing plan a multi-armed bandit experiment on the product's landing page testing three price schemes and two headline variants`
 
 ### Handoff downstream
-After announcements ship, invoke `/seo-guru optimize marketing/codefresh/announcements/ for AI answer engines`
+After announcements ship, invoke `/seo-guru optimize marketing/announcements/ for AI answer engines`
